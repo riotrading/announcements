@@ -1,13 +1,14 @@
-# Rio Releases
+# Rio Announcements
 
-Public-facing product releases, announcements, and changelog for Rio across the desktop application, trading engine, integrations, and future products.
+Public-facing product announcements, updates, and changelog for Rio across the desktop application, trading engine, integrations, and future products.
 
-## How Releases Are Organized
+## How Announcements Are Organized
 
-- Consolidated release notes are published under **Releases** as `release-YYYY-MM-DD`.
-- Public screenshots, preview GIFs, and demo recordings referenced in release update emails are attached directly as GitHub Release assets on each release.
+- Consolidated updates are published under **Releases** as `release-YYYY-MM-DD`.
+- Public screenshots, preview GIFs, and demo recordings referenced in update emails are attached directly as release assets.
 
 ## Links
 
 - Website: https://riotrading.app
 - Downloads: https://riotrading.app/download
+- Live Demo: https://rio-frontend-demo.vercel.app/#/dashboard
